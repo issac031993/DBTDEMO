@@ -1,0 +1,6 @@
+sources:
+  - name: demo
+    database: demo 
+    schema: demo
+    tables:
+      - name: weather
